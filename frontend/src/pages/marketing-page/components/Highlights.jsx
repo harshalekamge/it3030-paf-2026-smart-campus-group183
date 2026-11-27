@@ -10,7 +10,7 @@ import QueryStatsRoundedIcon from '@mui/icons-material/QueryStatsRounded';
 import SettingsSuggestRoundedIcon from '@mui/icons-material/SettingsSuggestRounded';
 import SupportAgentRoundedIcon from '@mui/icons-material/SupportAgentRounded';
 import ThumbUpAltRoundedIcon from '@mui/icons-material/ThumbUpAltRounded';
-import highlightsBackground from '../../../assets/highlights-background.png';
+import highlightsBackground from '../../../assets/highlights/highlights-bg.png';
 
 const items = [
   {
